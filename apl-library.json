@@ -1,0 +1,20 @@
+{
+  "name": "tiss",
+  "package": "tiss",
+  "version": "1.0.0",
+  "title": "مكتبة tiss — مكتبة tiss للغة APL للغة APL",
+  "description": "مكتبة tiss للغة APL. كلمات عربية للغة APL تلف حزمة tiss.",
+  "entry": "tiss_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "tiss"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "tiss"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-tiss"
+}
