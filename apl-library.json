@@ -3,7 +3,7 @@
  "package": "tiss",
  "version": "1.0.0",
  "title": "مكتبة tiss للغة APL",
- "description": "مكتبة tiss للغة APL. كلمات عربية للغة APL تلف حزمة tiss.",
+ "description": "التحقّق من مستندات TISS الصحية بأسماء عربية: الجداول والعمليات.",
  "entry": "tiss_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
