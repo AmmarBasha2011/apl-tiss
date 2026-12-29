@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة tiss للغة APL
 
 مكتبة tiss للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `tiss`.
